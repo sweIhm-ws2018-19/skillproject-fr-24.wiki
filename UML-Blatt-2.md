@@ -12,8 +12,12 @@ Lösung Aufgabe 1: <br>
 Lösung Aufgabe 3: <br>
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_3.png)
 Lösung Aufgabe 4: <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_4.png)
 Lösung Aufgabe 6: <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_6.png)
 Lösung Aufgabe 7: <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_7.JPG)
 Lösung Aufgabe 8: <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_8.png)
 Lösung Aufgabe 9: <br>
-
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_9.jpg)
