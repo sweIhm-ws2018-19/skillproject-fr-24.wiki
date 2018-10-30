@@ -7,11 +7,13 @@ Die restlichen Aufgaben wurden im Team bearbeitet und reviewed.<br>
 Die hochgeladenen Files lassen sich unter folgendem Link einsehen:
 [Aufgaben 1-9](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/tree/master/UML/%C3%9Cbung_2)
 
-Lösung Blatt 1: <br>
-Lösung Blatt 3:
-Lösung Blatt 4:
-Lösung Blatt 6:
-Lösung Blatt 7:
-Lösung Blatt 8:
-Lösung Blatt 9:
+Lösung Blatt 1: 
+        skillproject-fr-24/UML/Übung_2/Blatt_2_Aufgabe_1.PNG
+      <br>
+Lösung Blatt 3: <br>
+Lösung Blatt 4: <br>
+Lösung Blatt 6: <br>
+Lösung Blatt 7: <br>
+Lösung Blatt 8: <br>
+Lösung Blatt 9: <br>
 
