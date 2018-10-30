@@ -5,7 +5,7 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe wiki!
 ***
 
 ### Teammitglieder: <br>
-Jasmin Letterbauer (Ha ohne Nachzuschauen !) <br>
+Jasmin Lettenbauer (Ha ohne Nachzuschauen !) <br>
 Mel Mel <br>
 Leon (Ha mit Nachschauen !)<br>
 und ich :) 
