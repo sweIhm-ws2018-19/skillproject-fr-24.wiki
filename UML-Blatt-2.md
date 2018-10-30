@@ -7,5 +7,5 @@ Die restlichen Aufgaben wurden im Team bearbeitet und reviewed.<br>
 Die hochgeladenen Files lassen sich unter folgendem Link einsehen:
 [Aufgaben 1-9](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/tree/master/UML/%C3%9Cbung_2)
 
-![Lösung Aufgabe 1](         skillproject-fr-24/UML/Übung_2/Blatt_2_Aufgabe_1.PNG       )
+![Lösung Aufgabe 1](skillproject-fr-24/UML/Übung_2/Blatt_2_Aufgabe_1.PNG)
 
