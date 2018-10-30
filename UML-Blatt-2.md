@@ -6,5 +6,5 @@ Aufgaben 2 und 5 werden nach Absprache nicht bearbeitet <br>
 Die restlichen Aufgaben wurden im Team bearbeitet und reviewed.<br>
 Die hochgeladenen Files lassen sich unter folgendem Link einsehen:
 
-[Aufgabe 4 & 5](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/tree/master/UML/%C3%9Cbung_2)
+[Aufgaben 1-9](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/tree/master/UML/%C3%9Cbung_2)
 
