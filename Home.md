@@ -1,6 +1,6 @@
 # Softwareengineering Praktikum Gruppe 24 Wiki
 
-Willkommen im Wiki der skillproject-fr-24 Gruppe wiki!
+Willkommen im Wiki der skillproject-fr-24 Gruppe!
 
 ***
 
