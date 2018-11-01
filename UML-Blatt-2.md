@@ -20,4 +20,4 @@ Lösung Aufgabe 7: <br>
 Lösung Aufgabe 8: <br>
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt2_Aufg_8.png)
 Lösung Aufgabe 9: <br>
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_9.jpg)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/%C3%9Cbung_2/Blatt_2_Aufgabe_9.PNG)
