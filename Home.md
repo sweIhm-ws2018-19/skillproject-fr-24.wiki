@@ -12,9 +12,8 @@ und ich :)
 
 ***
 
-### Bisherige Learning Achievements<br>
-- Können 16 verschiedene Mokka-Rezepte herstellen.<br>
-- ...<br>
+### Unser Thema: Gesangstrainer<br>
+.<br>
 - _[coming soon]_<br>
 ***
 
