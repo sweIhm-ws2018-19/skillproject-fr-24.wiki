@@ -8,7 +8,9 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe!
 Jasmin Lettenbauer <br>
 Mel Mel <br>
 Leonardo (Ha mit Nachschauen !)<br>
-und ich :) 
+und ich :) <br>
+hier bitte jeder seinen Namen eintragen, der noch nicht hier steht :) <br>
+
 
 ***
 
