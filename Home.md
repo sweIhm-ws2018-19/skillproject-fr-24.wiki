@@ -9,7 +9,9 @@ Jasmin Lettenbauer <br>
 Mel Mel <br>
 Leonardo (Ha mit Nachschauen !)<br>
 und ich :) <br>
-hier bitte jeder seinen Namen eintragen, der noch nicht hier steht :) <br>
+Tobi <br>
+Verena <br>
+Charly <br>
 
 
 ***
