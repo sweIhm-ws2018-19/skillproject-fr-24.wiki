@@ -17,7 +17,7 @@ Charlotte George <br>
 ***
 
 ## Unser Thema: Gesangstrainer<br>
-Systemidee<br>
+###Systemidee<br>
 Wenn man Songbird gestartet hat, kann der Anwender sich entweder für Tipps für die Stimme oder fürs Trainieren der Stimme entscheiden <br>
 - _[coming soon]_<br>
 ***
