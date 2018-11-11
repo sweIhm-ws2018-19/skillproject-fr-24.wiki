@@ -4,7 +4,7 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe!
 
 ***
 
-### Teammitglieder: <br>
+## Teammitglieder: <br>
 Jasmin Lettenbauer <br>
 Mel Mel <br>
 Leonardo (Ha mit Nachschauen !)<br>
@@ -16,7 +16,7 @@ Charlotte George <br>
 
 ***
 
-### Unser Thema: Gesangstrainer<br>
+## Unser Thema: Gesangstrainer<br>
 Systemidee<br>
 Wenn man Songbird gestartet hat, kann der Anwender sich entweder für Tipps für die Stimme oder fürs Trainieren der Stimme entscheiden <br>
 - _[coming soon]_<br>
