@@ -18,7 +18,9 @@ Charlotte George <br>
 
 ## Unser Thema: Gesangstrainer<br>
 ### Systemidee<br>
+### Kurze Projektbeschreibung<br>
 Wenn man Songbird gestartet hat, kann der Anwender sich entweder für Tipps für die Stimme oder fürs Trainieren der Stimme entscheiden <br>
+Beim Trainieren der Stimme kann man entweder Koloraturen üben oder Intervalle, wozu es auch jeweil immer eine Erklärung gibt, die der Nutzer abfragen kann. 
 - _[coming soon]_<br>
 ***
 
