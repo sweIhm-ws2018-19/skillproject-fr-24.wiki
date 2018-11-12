@@ -7,8 +7,8 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe!
 ## Teammitglieder: <br>
 Jasmin Lettenbauer <br>
 Melanie Famao <br>
-Leonardo (Ha mit Nachschauen !)<br>
-und ich :) <br>
+Leonardo Hinz<br>
+Christopher Weber<br>
 Tobias Butzhammer <br>
 Verena Sager <br>
 Charlotte George <br>
