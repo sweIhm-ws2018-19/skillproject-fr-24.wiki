@@ -6,7 +6,7 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe!
 
 ## Teammitglieder: <br>
 Jasmin Lettenbauer <br>
-Mel Mel <br>
+Melanie Famao <br>
 Leonardo (Ha mit Nachschauen !)<br>
 und ich :) <br>
 Tobias Butzhammer <br>
