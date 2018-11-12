@@ -18,6 +18,10 @@ Charlotte George <br>
 
 ## Unser Thema: Gesangstrainer<br>
 ### Systemidee<br>
+Lerne zu Singen, dich aufzuwärmen und deine Stimme zu trainieren.
+Songbird ist der erste Virtuelle Vocal Coach von Alexa und ermöglicht durch tägliches Üben deine Stimme zu verbessern. 
+Umfangreiche Tipps und Ratschläge zur richtigen Körperhaltung, Lockerungsübungen und Gesangstechniken helfen dir, deinen Körper besser kennenzulernen und deinen Gesang auszubauen. 
+Mit Songbird  absolvierst du dein tägliches Gesangstraining, ob unter der Dusche, im Auto oder während dem Kochen. Mit Übungen zur richtigen Atmung und Tonalität, wärmst du deine Stimme auf und bist bereit los zu singen. <br>
 ### Kurze Projektbeschreibung<br>
 Wenn man Songbird gestartet hat, kann der Anwender sich entweder für Tipps für die Stimme oder fürs Trainieren der Stimme entscheiden <br>
 Beim Trainieren der Stimme kann man entweder Koloraturen üben oder Intervalle, wozu es auch jeweils immer eine Erklärung gibt, die der Nutzer abfragen kann.<br>
