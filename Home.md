@@ -17,6 +17,7 @@ Charlotte George <br>
 ***
 
 ## Unser Thema: Gesangstrainer<br>
+![Mikrofon](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/ProjectSongbird/Bilder/Mikrofon.jpeg)
 ### Systemidee<br>
 Lerne zu Singen, dich aufzuwärmen und deine Stimme zu trainieren.
 Songbird ist der erste Virtuelle Vocal Coach von Alexa und ermöglicht durch tägliches Üben deine Stimme zu verbessern. 
