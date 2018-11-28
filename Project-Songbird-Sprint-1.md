@@ -3,4 +3,5 @@
 Unser Sprint Ziel ist es, den Prototypen so zu erweitern, dass die mp3-Files der einzelnen Übungen <br>
 abspielen können. Dazu muss geklärt werden, wie die Musik-API von Alexxa mit dem Java Code verwendet werden kann <br>
 oder ob wir auf eine andere Programmiersprache umsteigen müssen. <br>
-Für das Sprint-Backlog wird exemplarisch die User Story Aufwärmen verwendet. <br>
+Für das Sprint-Backlog wird exemplarisch die User Story Aufwärmen sowie der Koloraturen verwendet.
+Noch dazu implementieren wir die Tipps.<br>
