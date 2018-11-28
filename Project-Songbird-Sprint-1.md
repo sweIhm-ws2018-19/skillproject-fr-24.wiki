@@ -5,5 +5,7 @@ abspielen können. Dazu muss geklärt werden, wie die Musik-API von Alexxa mit d
 oder ob wir auf eine andere Programmiersprache umsteigen müssen. <br>
 Für das Sprint-Backlog wird exemplarisch die User Story Aufwärmen sowie der Koloraturen verwendet.
 Noch dazu implementieren wir die Tipps.<br>
+Unser Aktivitätsdiagramm: <br>
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint1/Sprint1_Aktivit%C3%A4tsdiagramm.png)
 Unser Klassendiagramm zu den Tipps: <br>
 ![Klassendiagramm unserer Tipp Liste](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint1/Klassendiagramm_TipList.png)
