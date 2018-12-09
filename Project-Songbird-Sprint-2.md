@@ -1,4 +1,10 @@
 # Sprint 2 Alexxa Songbird
+[Zurück zu Sprint1](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/wiki/Project-Songbird-Sprint-1)
 ## Sprint Ziel
 Unser Sprint Ziel ist es, dass die Audio Files zu den Lektionen abgespielt werden, sodass der Nutzer sie wirklich nutzen kann und keine Platzhalter mehr vorkommen.<br>
 Außerdem werden die Vogellaute, die zur Begrüßung abgespielt werden, eingebunden. <br>
+## Unser Aktivitätsdiagramm
+//TODO: AKtivitätsdiagramm f Sprint2
+
+## Unser Klassendiagramm
+//TODO
