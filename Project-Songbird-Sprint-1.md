@@ -1,5 +1,5 @@
 # Sprint1 <br>
-[Weiter zu Sptint 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/wiki/Project-Songbird-Sprint-2)
+[Weiter zu Sptint2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/wiki/Project-Songbird-Sprint-2)
 ## Sprint Ziel <br>
 ________
 Unser Sprint Ziel ist es, den Prototypen so zu erweitern, dass die mp3-Files der einzelnen Übungen <br>
