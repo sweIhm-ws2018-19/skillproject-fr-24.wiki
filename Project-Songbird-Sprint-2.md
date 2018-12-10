@@ -5,7 +5,9 @@ Unser Sprint Ziel ist es, dass die Audio Files zu den Lektionen abgespielt werde
 Außerdem werden die Vogellaute, die zur Begrüßung abgespielt werden, eingebunden. <br>
 ## Unser Aktivitätsdiagramm
 Version 1:
-![Aktivitätsdiagramm VS1](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm.JPG)
+![Aktivitätsdiagramm VS1](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm.JPG) <br>
+Version 2: 
+![VS2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm.JPG)
 
 ## Unser Klassendiagramm
 //TODO
