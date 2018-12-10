@@ -6,8 +6,9 @@ Außerdem werden die Vogellaute, die zur Begrüßung abgespielt werden, eingebun
 ## Unser Aktivitätsdiagramm
 Version 1:
 ![Aktivitätsdiagramm VS1](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm1.JPG) <br>
+_________________________
 Version 2: 
-![VS2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm.JPG)
+![VS2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm2.JPGPG)
 
 ## Unser Klassendiagramm
 //TODO
