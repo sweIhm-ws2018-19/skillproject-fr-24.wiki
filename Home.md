@@ -4,12 +4,12 @@ Willkommen im Wiki der skillproject-fr-24 Gruppe!
 
 ***
 
-## Teammitglieder FK07: <br>
+### Teammitglieder FK07: <br>
 Jasmin Lettenbauer <br>
 Melanie Famao <br>
 Leonardo Hinz<br>
 Christopher Weber<br>
-## Teammitglieder FK14: <br>
+### Teammitglieder FK14: <br>
 Tobias Butzhammer <br>
 Verena Sager <br>
 Charlotte George <br>
