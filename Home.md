@@ -2,8 +2,6 @@
 
 Willkommen im Wiki der skillproject-fr-24 Gruppe!
 
-***
-
 ### Teammitglieder FK07: <br>
 Jasmin Lettenbauer <br>
 Melanie Famao <br>
