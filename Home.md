@@ -1,7 +1,7 @@
 # Softwareengineering Praktikum Gruppe 24 Wiki
 
 Willkommen im Wiki der skillproject-fr-24 Gruppe!
-![Welcome](https://cdn.pixabay.com/photo/2016/02/19/11/36/microphone-1209816_960_720.jpg)
+![Welcome](https://cdn.pixabay.com/photo/2016/03/22/15/47/board-1273128__340.jpg)
 
 ### Teammitglieder FK07: <br>
 Jasmin Lettenbauer <br>
