@@ -9,3 +9,6 @@ Version 1:
 _________________________
 Version 2: 
 ![VS2](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/Aktivit%C3%A4tsdiagramm2.JPG)
+
+## Unser UML Klassendiagramm
+[Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-24/blob/master/UML/Sprint2/ListContainers_UML_KD.pdf)
